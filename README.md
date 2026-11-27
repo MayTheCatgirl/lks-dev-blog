@@ -10,11 +10,11 @@ If you'd prefer to browse the blog from a descriptive list of posts, an index is
 Whilst early pages on the blog are written exlusively by Kimura-san and Wada-san, six members of the development team - or "samurai" as the blog calls them - appear regularly on the blog in some capacity. These are:
 
 * Yoshiro Kimura (木村 祥朗) - Producer
-* Yoichi Kawaguchi (川口 洋一) - Director (later replaced by Kimura)
-* Norikazu Yasunaga (安永 紀和) - Game Designer/AI Planner
-* Hideo Minaba (皆葉 英夫) - Character Designer
+* Yoichi Kawaguchi (川口 洋一) - Director (Town Factory, later replaced by Kimura)
+* Norikazu Yasunaga (安永 紀和) - Game Designer/AI Planner (Cing)
+* Hideo Minaba (皆葉 英夫) - Character Designer (Designation)
 * Kazuyuki Kurashima (倉島 一幸) - Monster Designer
-* Yasuhiro Wada (和田 康宏) - Executive Producer
+* Yasuhiro Wada (和田 康宏) - Executive Producer (Marvelous)
 
 Nobuhiko Nakamura also appears from 2008 onwards as the blog's "PR Minister". PR is used on the blog to refer to promotions in general, not just Public Relations.
 
@@ -22,11 +22,12 @@ Nobuhiko Nakamura also appears from 2008 onwards as the blog's "PR Minister". PR
 
 Development was split across several locations and studios around the world, including:
 
-* Townfactory - Kyushu
 * Cing - Fukuoka (main development)
+* Townfactory - Kyushu (secondary development
 * Marvelous - Tokyo
-* Vanpool - Tokyo (external sound design)
-* Delfi Sound - Tokyo (internal sound design and recording)
+* Vanpool - Tokyo (external sound design, effects)
+* Delfi Sound - Tokyo (internal sound design and recording, soundtrack)
+* SHIROGUMI INC. - Tokyo (cutscenes)
 * Marvelous USA - California
 * XSEED Games - California (US localisation)
 * Rising Star Games - Luton (EU localisation)
